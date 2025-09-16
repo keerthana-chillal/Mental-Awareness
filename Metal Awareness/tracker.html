@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mental Awareness | Tracker</title>
+  <link rel="stylesheet" href="main.css">
+  <script src="app.js" defer></script>
+</head>
+<body style="background-image: url('img/pic3.jpg'); background-size: cover; background-attachment: fixed;">
+  <header>
+    <h1>Mood Tracker 📊</h1>
+    <nav class="navbar">
+      <a href="home.html">Home</a>
+      <a href="tips.html">Tips</a>
+      <a href="tracker.html">Mood Tracker</a>
+    </nav>
+  </header>
+
+  <section class="tracker-box">
+    <h2>Weekly Mood Log</h2>
+    <table>
+      <tr>
+        <th>Day</th><th>Mood (1–5)</th><th>Activity</th><th>Notes</th>
+      </tr>
+      <tr><td>Monday</td><td>4</td><td>Walk</td><td>Felt relaxed</td></tr>
+      <tr><td>Tuesday</td><td>2</td><td>Study</td><td>Stressful</td></tr>
+    </table>
+
+    <h3>Log Today’s Mood</h3>
+    <button onclick="logMood()">Log Mood</button>
+    <button onclick="showAffirmation()">Get Affirmation</button>
+    <button onclick="checkAverageMood()">Check Average Mood</button>
+    <p id="output"></p>
+    <p id="date"></p>
+  </section>
+</body>
+</html>

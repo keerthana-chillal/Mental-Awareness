@@ -1,0 +1,78 @@
+/* General */
+body {
+  font-family: "Segoe UI", sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f7fdf7;
+  color: #333;
+}
+
+/* Header & Navbar */
+header {
+  background: #2d6a4f;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+.navbar a:hover {
+  color: #ffd166;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  position: relative;
+}
+.banner {
+  width: 100%;
+  max-height: 300px;
+  object-fit: cover;
+}
+.hero-text {
+  margin: 20px auto;
+  max-width: 700px;
+}
+
+/* Sections */
+section {
+  padding: 20px;
+  text-align: center;
+}
+
+/* Tables */
+table {
+  width: 80%;
+  margin: 0 auto;
+  border-collapse: collapse;
+  background: rgba(255, 255, 255, 0.9);
+}
+th, td {
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+th {
+  background: #95d5b2;
+}
+
+/* Images */
+.center-img {
+  display: block;
+  margin: 20px auto;
+  max-width: 400px;
+  border-radius: 10px;
+}
+
+/* Tracker Box */
+.tracker-box {
+  background: rgba(255, 255, 255, 0.85);
+  margin: 30px auto;
+  padding: 20px;
+  border-radius: 12px;
+  max-width: 700px;
+}
